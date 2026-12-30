@@ -36,9 +36,8 @@
 
   <!-- Contribution Snake Animation -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kurovoid0005-coder/kurovoid0005-coder/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kurovoid0005-coder/kurovoid0005-coder/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/kurovoid0005-coder/kurovoid0005-coder/output/github-contribution-grid-snake-dark.svg" width="100%" />
+   <!-- Live Cyber Monitor -->
+  <img src="./assets/monitor.svg" alt="KURO.VOID Live Cyber Monitor" width="100%" />
   </picture>
 
   <br/><br/>
