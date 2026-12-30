@@ -1,8 +1,8 @@
 <div align="center">
 
-  <!-- Hero Banner -->
+  <!-- Hero Live Hologram Banner -->
   <a href="https://youtube.com/@user-po8bv6bi9v?si=tKF1M6kAr0kdFh_6">
-    <img src="./assets/banner.jpeg" alt="KURO.VOID Banner" width="100%" />
+    <img src="./assets/banner.svg" alt="KURO.VOID Live Hologram Banner" width="100%" />
   </a>
 
   <br/><br/>
